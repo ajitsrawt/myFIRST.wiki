@@ -1,0 +1,8 @@
+
+***
+ #include<iostream.h>
+   void main()
+    { 
+       cout<<"Hello World";
+    }[[|https://www.google.com/imgres?imgurl=https%3A%2F%2Fpbs.twimg.com%2Fprofile_images%2F1162267138842755075%2FzxLifsgg_400x400.jpg&imgrefurl=https%3A%2F%2Ftwitter.com%2Fimrankhanpti%2Fstatus%2F1423165266977038336&tbnid=XCb1QPvVUfUCRM&vet=12ahUKEwjQ2pHXzLjyAhUIQn0KHdTiD-kQMygBegUIARDLAQ..i&docid=a8-mfnVvQZH4TM&w=400&h=400&itg=1&q=imran%20khan&ved=2ahUKEwjQ2pHXzLjyAhUIQn0KHdTiD-kQMygBegUIARDLAQ]]
+ 
